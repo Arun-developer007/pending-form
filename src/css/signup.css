@@ -1,0 +1,92 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root
+{
+    --dark:black;
+    --light:white;
+    --gray:gray;
+    --button:crimson;
+}
+.signup
+{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+}
+.signup>.sign-left
+{
+    height: 100vh;
+    flex-basis: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:var(--gray);
+    border: 1px solid var(--dark);
+}
+.signup>.sign-right
+{
+    height: 100vh;
+    flex-basis: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 1px solid var(--dark);
+    background-color: var(--dark);
+}
+
+.sign-right>.sign-form
+{
+    height: 400px;
+    width: 450px;
+    border: 1px solid var(--dark);
+    display: flex;
+    flex-direction: column;
+    border-radius: 25px;
+    padding: 10px;
+    align-items: center;
+    background-color: var(--light);
+}
+.sign-form>#sign-user,#sign-email,#sign-password
+{
+    height: 40px;
+    width: 85%;
+    border: 1px solid black;
+    margin-top: 25px;
+}
+#sign-user[placeholder],
+#sign-email[placeholder],
+#sign-password[placeholder]
+{
+    text-indent: 15px;
+}
+#sign-logo
+{
+ font-family: Arial, Helvetica, sans-serif;
+ font-weight: bold;
+ cursor: pointer;
+ margin-top: 15px;
+}
+#submit-button
+{
+    height: 40px;
+    width: 85%;
+    background-color: var(--button);
+    border: none;
+    cursor: pointer;
+    color: var(--light);
+    margin-top: 25px;
+
+    &:hover
+    {
+        transition: all 1s ease-in 1s;
+        background-color: rgb(96, 14, 30);
+    }
+}
+
+
